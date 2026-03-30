@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Simple</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      padding: 1rem;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .price {
+      font-weight: bold;
+      margin: 0.5rem 0;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mi Tienda</h1>
+  <p>Demo rápida para VSCode + GitHub</p>
+</header>
+
+<section class="container">
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Producto 1">
+    <h3>Producto 1</h3>
+    <p class="price">$10.000</p>
+    <button onclick="addToCart('Producto 1')">Comprar</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Producto 2">
+    <h3>Producto 2</h3>
+    <p class="price">$15.000</p>
+    <button onclick="addToCart('Producto 2')">Comprar</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Producto 3">
+    <h3>Producto 3</h3>
+    <p class="price">$20.000</p>
+    <button onclick="addToCart('Producto 3')">Comprar</button>
+  </div>
+</section>
+
+<script>
+  function addToCart(product) {
+    alert(product + ' agregado al carrito 🛒');
+  }
+</script>
+
+</body>
+</html>
